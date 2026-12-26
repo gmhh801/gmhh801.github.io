@@ -45,8 +45,34 @@ window.PORTFOLIO_DATA = {
 
   sections: [
     {
-      id: "bibliotecologia",
+      id: "proyectos",
       num: "01",
+      title: "Proyectos",
+      shortLabel: "Proyectos",
+      unitSingular: "proyecto",
+      unitPlural: "proyectos",
+      columns: ["Proyecto y enlaces", "Tipo", "Plataforma"],
+      items: [
+        {
+          id: "P1",
+          title: "Diario Espiritual — San Pablo de la Cruz",
+          context: "Edición digital y archivo navegable",
+          venue: "<strong>Google Sites</strong>",
+          drawerLabel: "Descripción",
+          abstract: "Edición digital en línea del Diario Espiritual escrito por San Pablo de la Cruz durante su retiro de cuarenta días en la sacristía de San Carlos de Castellazzo (del 23 de noviembre de 1720 al 1 de enero de 1721). Organiza la introducción histórica y cada jornada del diario en una lectura web estructurada por fechas.",
+          tags: ["edición digital", "archivo", "espiritualidad", "texto histórico"],
+          links: [
+            {
+              label: "Visitar sitio",
+              url: "https://sites.google.com/view/diario-espiritual-pablo-cruz/p%C3%A1gina-principal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "bibliotecologia",
+      num: "02",
       title: "Bibliotecología y Servicios de Información",
       shortLabel: "Bibliotecología",
       columns: ["Título y materiales", "Contexto / Materia", "Institución / Año"],
@@ -100,7 +126,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "ensayos",
-      num: "02",
+      num: "03",
       title: "Ensayos, Filosofía y Divulgación",
       shortLabel: "Ensayos y Divulgación",
       columns: ["Título y materiales", "Tema / Enfoque", "Fecha"],
@@ -154,7 +180,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "escritura",
-      num: "03",
+      num: "04",
       title: "Escritura y Poesía",
       shortLabel: "Escritura y Poesía",
       columns: ["Título y materiales", "Forma", "Fecha"],

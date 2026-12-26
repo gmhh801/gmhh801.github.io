@@ -251,7 +251,9 @@
 
     const htmlParts = window.PORTFOLIO_DATA.sections.map((sec) => {
       const n = sec.items.length;
-      const countLabel = `${n} ${n === 1 ? "entrada" : "entradas"}`;
+      const singular = sec.unitSingular || "entrada";
+      const plural = sec.unitPlural || "entradas";
+      const countLabel = `${n} ${n === 1 ? singular : plural}`;
       const cols = sec.columns || ["Título y materiales", "Contexto", "Fecha"];
 
       return `
