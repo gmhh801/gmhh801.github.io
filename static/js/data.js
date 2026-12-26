@@ -67,6 +67,21 @@ window.PORTFOLIO_DATA = {
               url: "https://sites.google.com/view/diario-espiritual-pablo-cruz/p%C3%A1gina-principal"
             }
           ]
+        },
+        {
+          id: "P2",
+          title: "Ejercicios de Catalogación I (RCAA2 y MARC 21)",
+          context: "Catálogo de prácticas · FFyL, UNAM",
+          venue: "<strong>Google Sites</strong>",
+          drawerLabel: "Descripción",
+          abstract: "Recopilación web de ejercicios prácticos de catalogación descriptiva elaborados para la materia de Catalogación I en el Colegio de Bibliotecología de la Facultad de Filosofía y Letras (UNAM). Incluye series de ejercicios aplicados con las Reglas de Catalogación Angloamericanas (RCAA2) y el formato MARC 21.",
+          tags: ["catalogación", "RCAA2", "MARC 21", "UNAM"],
+          links: [
+            {
+              label: "Visitar sitio",
+              url: "https://sites.google.com/view/ejercicios-de-catalogacion-uno/p%C3%A1gina-principal"
+            }
+          ]
         }
       ]
     },
