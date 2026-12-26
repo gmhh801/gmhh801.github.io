@@ -14,18 +14,18 @@ window.PORTFOLIO_DATA = {
     ],
     ledgerRows: [
       {
-        label: "Formación",
-        value: "Bibliotecología y Estudios de la Información · UNAM",
+        label: "Instituto Bonó",
+        value: "Filosofía · República Dominicana <span class=\"status-tag\">(en curso)</span>",
         primary: true
       },
       {
-        label: "Enfoque",
-        value: "Servicios bibliotecarios, organización de la información y referencia digital",
+        label: "UNAM",
+        value: "Bibliotecología y Estudios de la Información <span class=\"status-tag\">(estudios en pausa)</span>",
         primary: true
       },
       {
         label: "Intereses",
-        value: "Información y brecha digital &nbsp;·&nbsp; Filosofía &nbsp;·&nbsp; Ensayo y escritura creativa",
+        value: "Filosofía y fenomenología &nbsp;·&nbsp; Organización de la información &nbsp;·&nbsp; Servicios bibliotecarios &nbsp;·&nbsp; Edición digital",
         primary: false
       },
       {
@@ -35,7 +35,7 @@ window.PORTFOLIO_DATA = {
       }
     ],
     bioParagraphs: [
-      "En este espacio reúno algunos de los trabajos realizados durante mi formación como bibliotecólogo en la <strong>Universidad Nacional Autónoma de México (UNAM)</strong>, junto con ensayos sobre el fenómeno de la información, divulgación y textos de escritura personal."
+      "Estudiante de Filosofía en el <strong>Instituto Superior Pedro Francisco Bonó</strong> (República Dominicana), con formación previa en Bibliotecología y Estudios de la Información en la <strong>Universidad Nacional Autónoma de México (UNAM)</strong>. En este espacio reúno proyectos digitales, trabajos académicos, ensayos sobre filosofía e información, y textos de escritura personal."
     ],
     featuredLines: [
       "Archivo completo y entradas originales en <a href=\"https://rzyo7.blogspot.com/\" target=\"_blank\" rel=\"noopener\"><strong>Mi blog (rzyo7.blogspot.com) ↗</strong></a>."
@@ -340,18 +340,18 @@ window.PORTFOLIO_DATA = {
     ],
     topicsRows: [
       {
+        area: "Filosofía",
+        detail: "Estudios filosóficos, fenomenología, hermenéutica e historia de las ideas",
+        place: "Instituto Superior Pedro Francisco Bonó · RD"
+      },
+      {
         area: "Bibliotecología",
-        detail: "Diseño de servicios bibliotecarios, bibliotecas especializadas y servicios de referencia digital",
-        place: "UNAM"
+        detail: "Catalogación (RCAA2 / MARC 21), diseño de servicios bibliotecarios y referencia digital",
+        place: "FFyL · UNAM"
       },
       {
-        area: "Estudios de la información",
-        detail: "Concepto de información, organización del conocimiento y brecha digital",
-        place: "Investigación y divulgación"
-      },
-      {
-        area: "Escritura y filosofía",
-        detail: "Ensayos breves, poesía y apuntes narrativos",
+        area: "Estudios de la información y escritura",
+        detail: "Organización del conocimiento, brecha digital, ediciones digitales, ensayo y poesía",
         place: "2021 – 2026"
       }
     ],
