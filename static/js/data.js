@@ -70,6 +70,22 @@ window.PORTFOLIO_DATA = {
         },
         {
           id: "P2",
+          title: "Diario Espiritual de San Pablo de la Cruz (Podcast)",
+          badges: ["En curso"],
+          context: "Podcast / Lectura comentada",
+          venue: "<strong>YouTube</strong> · 2025 – presente",
+          drawerLabel: "Descripción",
+          abstract: "Serie de audio en curso dedicada a recorrer y comentar el Diario Espiritual de San Pablo de la Cruz (1720–1721), acompañando en formato sonoro la edición digital del texto.",
+          tags: ["podcast", "audio", "espiritualidad", "San Pablo de la Cruz"],
+          links: [
+            {
+              label: "Escuchar en YouTube",
+              url: "https://www.youtube.com/playlist?list=PLO_b17Lz9WNX4iBfwTQqtppJCFzmbK4Da"
+            }
+          ]
+        },
+        {
+          id: "P3",
           title: "Ejercicios de Catalogación I (RCAA2 y MARC 21)",
           context: "Catálogo de prácticas · FFyL, UNAM",
           venue: "<strong>Google Sites</strong>",
