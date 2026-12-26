@@ -1,4 +1,4 @@
-# Portafolio personal — Geovani Misael Hernández H.
+# Portafolio personal — Geovani Misael Hernández
 
 Sitio estático minimalista (estilo *Swiss Tabular Index*) construido con HTML, CSS y JavaScript puro, sin frameworks ni dependencias.
 

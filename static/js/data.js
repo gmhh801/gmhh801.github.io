@@ -1,11 +1,11 @@
 /**
- * Datos del portafolio personal de Geovani Misael Hernández H.
+ * Datos del portafolio personal de Geovani Misael Hernández
  * Edita este archivo para actualizar tu perfil, secciones, textos o enlaces.
  */
 
 window.PORTFOLIO_DATA = {
   profile: {
-    name: "Geovani Misael Hernández H.",
+    name: "Geovani Misael Hernández",
     portrait: "static/img/profile.jpg",
     siteNav: [
       { id: "inicio", label: "Inicio", type: "page" },
