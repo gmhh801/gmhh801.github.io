@@ -20,7 +20,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         label: "UNAM",
-        value: "Bibliotecología y Estudios de la Información <span class=\"status-tag\">(estudios en pausa)</span>",
+        value: "Bibliotecología y Estudios de la Información <span class=\"status-tag\">(2020–2022)</span>",
         primary: true
       },
       {
