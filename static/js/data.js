@@ -38,7 +38,7 @@ window.PORTFOLIO_DATA = {
       "Estudiante de Filosofía en el <strong>Instituto Superior Pedro Francisco Bonó</strong> (República Dominicana), con formación previa en Bibliotecología y Estudios de la Información en la <strong>Universidad Nacional Autónoma de México (UNAM)</strong>. En este espacio reúno proyectos digitales, trabajos académicos, ensayos sobre filosofía e información, y textos de escritura personal."
     ],
     featuredLines: [
-      "Archivo completo y entradas originales en <a href=\"https://rzyo7.blogspot.com/\" target=\"_blank\" rel=\"noopener\"><strong>Mi blog (rzyo7.blogspot.com) ↗</strong></a>."
+      "Archivo completo y entradas originales en <a href=\"https://rzyo7.blogspot.com/\" target=\"_blank\" rel=\"noopener\"><strong>Cuaderno de Geovani Misael Hernández (rzyo7.blogspot.com) ↗</strong></a>."
     ],
     contactLine: "Para contacto, colaboraciones o consultas, escríbeme a <a href=\"mailto:geovanihernandez@proton.me\">geovanihernandez@proton.me</a> o visita la sección <a href=\"#contacto\" data-page-nav=\"contacto\">Acerca y Contacto</a>."
   },
@@ -372,6 +372,6 @@ window.PORTFOLIO_DATA = {
         place: "2021 – 2026"
       }
     ],
-    licenseNoteHtml: "Los trabajos académicos, ensayos y materiales informativos publicados en <em>Mi blog académico</em> por Geovani Misael Hernández se distribuyen bajo una <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>. <strong>Excepción:</strong> los textos de poesía y escritura literaria quedan reservados bajo © Geovani Misael Hernández — Todos los derechos reservados."
+    licenseNoteHtml: "Los trabajos académicos, ensayos y materiales informativos publicados en <em>Cuaderno de Geovani Misael Hernández</em> se distribuyen bajo una <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>. <strong>Excepción:</strong> los textos de poesía y escritura literaria quedan reservados bajo © Geovani Misael Hernández — Todos los derechos reservados."
   }
 };
