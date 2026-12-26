@@ -14,6 +14,11 @@ window.PORTFOLIO_DATA = {
     ],
     ledgerRows: [
       {
+        label: "Pasionistas",
+        value: "<a href=\"https://www.pasionistasreg.com/profesos-temporales\" target=\"_blank\" rel=\"noopener\">Congregación de la Pasión · Provincia de Cristo Rey</a> <span class=\"status-tag\">(hermano en formación)</span>",
+        primary: true
+      },
+      {
         label: "Instituto Bonó",
         value: "Filosofía · República Dominicana <span class=\"status-tag\">(en curso)</span>",
         primary: true
@@ -25,7 +30,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         label: "Intereses",
-        value: "Filosofía y fenomenología &nbsp;·&nbsp; Organización de la información &nbsp;·&nbsp; Servicios bibliotecarios &nbsp;·&nbsp; Edición digital",
+        value: "Filosofía y fenomenología &nbsp;·&nbsp; Espiritualidad pasionista &nbsp;·&nbsp; Organización de la información &nbsp;·&nbsp; Edición digital",
         primary: false
       },
       {
@@ -35,7 +40,7 @@ window.PORTFOLIO_DATA = {
       }
     ],
     bioParagraphs: [
-      "Estudiante de Filosofía en el <strong>Instituto Superior Pedro Francisco Bonó</strong> (República Dominicana), con formación previa en Bibliotecología y Estudios de la Información en la <strong>Universidad Nacional Autónoma de México (UNAM)</strong>. En este espacio reúno proyectos digitales, trabajos académicos, ensayos sobre filosofía e información, y textos de escritura personal."
+      "Hermano religioso de la <strong>Congregación de la Pasión (Misioneros Pasionistas, Provincia de Cristo Rey)</strong> y estudiante de Filosofía en el <strong>Instituto Superior Pedro Francisco Bonó</strong> (República Dominicana), con formación previa en Bibliotecología y Estudios de la Información en la <strong>Universidad Nacional Autónoma de México (UNAM)</strong>. En este espacio reúno proyectos digitales, crónicas comunitarias, trabajos académicos, ensayos sobre filosofía e información, y textos de escritura personal."
     ],
     featuredLines: [
       "Archivo completo y entradas originales en <a href=\"https://rzyo7.blogspot.com/\" target=\"_blank\" rel=\"noopener\"><strong>Cuaderno de Geovani Misael Hernández (rzyo7.blogspot.com) ↗</strong></a>."
@@ -225,8 +230,79 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
-      id: "escritura",
+      id: "cronicas",
       num: "04",
+      title: "Crónicas y Noticias Provinciales",
+      shortLabel: "Crónicas y Noticias",
+      unitSingular: "publicación",
+      unitPlural: "publicaciones",
+      columns: ["Título y enlace", "Participación", "Medio / Fecha"],
+      items: [
+        {
+          id: "C1",
+          title: "Jubileo de la Vida Consagrada",
+          context: "Crónica (en coautoría)",
+          venue: "<strong>Pasionistas · Prov. Cristo Rey</strong>",
+          drawerLabel: "Resumen",
+          abstract: "Crónica cofirmada junto con el Coh. Braulio Manuel Rodríguez González sobre la vivencia comunitaria del Jubileo de la Vida Consagrada y la renovación de la misión desde el carisma de la Pasión.",
+          tags: ["vida consagrada", "jubileo", "crónica"],
+          links: [
+            {
+              label: "Leer crónica",
+              url: "https://www.pasionistasreg.com/jubileo-vida-consagrada"
+            }
+          ]
+        },
+        {
+          id: "C2",
+          title: "60.º Aniversario del Colegio San Gabriel de la Dolorosa",
+          context: "Crónica (autoría)",
+          venue: "<strong>Pasionistas · Prov. Cristo Rey</strong>",
+          drawerLabel: "Resumen",
+          abstract: "Crónica conmemorativa firmada por el Coh. Geovani Misael Hernández Hernández con motivo del 60.º aniversario del Colegio San Gabriel de la Dolorosa y su legado educativo desde el carisma pasionista.",
+          tags: ["educación", "carisma pasionista", "crónica"],
+          links: [
+            {
+              label: "Leer crónica",
+              url: "https://www.pasionistasreg.com/aniversario-colegio-san-gabriel"
+            }
+          ]
+        },
+        {
+          id: "C3",
+          title: "Toma de posesión canónica — Parroquia Nuestra Señora de la Paz",
+          context: "Noticia provincial (mención)",
+          venue: "<strong>Pasionistas · Prov. Cristo Rey</strong> · Jul 2025",
+          drawerLabel: "Resumen",
+          abstract: "Nota institucional sobre la toma de posesión canónica en República Dominicana, con presencia de los padres y hermanos pasionistas en formación filosófica de la Provincia de Cristo Rey.",
+          tags: ["República Dominicana", "comunidad", "noticia"],
+          links: [
+            {
+              label: "Ver noticia",
+              url: "https://www.pasionistasreg.com/toma-de-posesi%C3%B3n"
+            }
+          ]
+        },
+        {
+          id: "C4",
+          title: "Jornada Vocacional en La Peña, San Francisco de Macorís",
+          context: "Crónica y acompañamiento vocacional",
+          venue: "<strong>Pasionistas · Prov. Cristo Rey</strong> · Mar 2025",
+          drawerLabel: "Resumen",
+          abstract: "Crónica de la Jornada Vocacional celebrada del 4 al 6 de marzo de 2025 en la comunidad Pasionista de San Pablo de la Cruz (La Peña, San Francisco de Macorís, RD), compartiendo vida, fe y carisma pasionista con jóvenes.",
+          tags: ["pastoral vocacional", "República Dominicana", "crónica"],
+          links: [
+            {
+              label: "Leer crónica",
+              url: "https://www.pasionistasreg.com/jornada-vocacional-dominicana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "escritura",
+      num: "05",
       title: "Escritura y Poesía",
       shortLabel: "Escritura y Poesía",
       note: "© Geovani Misael Hernández — Todos los derechos reservados. Los textos de poesía y escritura literaria quedan excluidos de la licencia Creative Commons.",
@@ -342,6 +418,12 @@ window.PORTFOLIO_DATA = {
         url: "https://www.blogger.com/profile/17751734631479129377"
       },
       {
+        channel: "Provincia de Cristo Rey",
+        detail: "Directorio de profesos temporales — Congregación de la Pasión",
+        actionLabel: "pasionistasreg.com",
+        url: "https://www.pasionistasreg.com/profesos-temporales"
+      },
+      {
         channel: "Correo electrónico",
         detail: "Consultas, colaboraciones o mensajes directos",
         actionLabel: "geovanihernandez@proton.me",
@@ -356,6 +438,11 @@ window.PORTFOLIO_DATA = {
       // }
     ],
     topicsRows: [
+      {
+        area: "Vida religiosa y espiritualidad",
+        detail: "Formación pasionista, crónicas comunitarias y difusión de fuentes de San Pablo de la Cruz",
+        place: "Congregación de la Pasión · Prov. Cristo Rey"
+      },
       {
         area: "Filosofía",
         detail: "Estudios filosóficos, fenomenología, hermenéutica e historia de las ideas",
