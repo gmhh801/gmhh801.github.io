@@ -383,6 +383,14 @@ a {
   flex-direction: column;
 }
 
+.section-license-note {
+  margin-top: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
 .writing-row {
   padding: 0.9rem 0.5rem;
   margin: 0 -0.5rem;

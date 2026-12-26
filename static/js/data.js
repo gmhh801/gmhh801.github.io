@@ -30,7 +30,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         label: "Licencia",
-        value: "<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>",
+        value: "<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a> (trabajos académicos y ensayos) &nbsp;·&nbsp; Poesía y escritura literaria: © Todos los derechos reservados",
         primary: false
       }
     ],
@@ -229,6 +229,7 @@ window.PORTFOLIO_DATA = {
       num: "04",
       title: "Escritura y Poesía",
       shortLabel: "Escritura y Poesía",
+      note: "© Geovani Misael Hernández — Todos los derechos reservados. Los textos de poesía y escritura literaria quedan excluidos de la licencia Creative Commons.",
       columns: ["Título y materiales", "Forma", "Fecha"],
       items: [
         {
@@ -371,6 +372,6 @@ window.PORTFOLIO_DATA = {
         place: "2021 – 2026"
       }
     ],
-    licenseNoteHtml: "Todo el contenido publicado en <em>Mi blog académico</em> por Geovani Hernández se distribuye bajo una <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional</a>, salvo que se indique lo contrario."
+    licenseNoteHtml: "Los trabajos académicos, ensayos y materiales informativos publicados en <em>Mi blog académico</em> por Geovani Misael Hernández se distribuyen bajo una <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>. <strong>Excepción:</strong> los textos de poesía y escritura literaria quedan reservados bajo © Geovani Misael Hernández — Todos los derechos reservados."
   }
 };

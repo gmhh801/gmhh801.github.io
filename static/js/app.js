@@ -270,6 +270,7 @@
           <div class="writing-list">
             ${sec.items.map(renderItem).join("")}
           </div>
+          ${sec.note ? `<p class="section-license-note">${sec.note}</p>` : ""}
         </section>
       `;
     });
