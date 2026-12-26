@@ -70,13 +70,13 @@ window.PORTFOLIO_DATA = {
         },
         {
           id: "P2",
-          title: "Diario Espiritual de San Pablo de la Cruz (Podcast)",
+          title: "Diario Espiritual de San Pablo de la Cruz (Audiolibro)",
           badges: ["En curso"],
-          context: "Podcast / Lectura comentada",
+          context: "Audiolibro / Lectura en voz alta",
           venue: "<strong>YouTube</strong> · 2025 – presente",
           drawerLabel: "Descripción",
-          abstract: "Serie de audio en curso dedicada a recorrer y comentar el Diario Espiritual de San Pablo de la Cruz (1720–1721), acompañando en formato sonoro la edición digital del texto.",
-          tags: ["podcast", "audio", "espiritualidad", "San Pablo de la Cruz"],
+          abstract: "Lectura en voz alta del Diario Espiritual de San Pablo de la Cruz (1720–1721) en formato de audiolibro en curso, acompañando en audio la edición digital del texto.",
+          tags: ["audiolibro", "lectura", "espiritualidad", "San Pablo de la Cruz"],
           links: [
             {
               label: "Escuchar en YouTube",
