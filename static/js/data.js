@@ -147,6 +147,21 @@ window.PORTFOLIO_DATA = {
       columns: ["Título y materiales", "Tema / Enfoque", "Fecha"],
       items: [
         {
+          id: "E0",
+          title: "La enfermedad en los Taínos: ¿una alternativa terapéutica en el contexto dominicano?",
+          context: "Fenomenología, historia y salud",
+          venue: "Dic 2026",
+          drawerLabel: "Resumen",
+          abstract: "Ensayo que articula la noción de razón razonable (Villoro), historia acumulada (Bourdieu) y la fenomenología de la enfermedad vivida (Heidegger, Illness) para acercarse a la cosmogonía taína y la labor de los behíques a partir de Fray Ramón Pané y Pedro Mártir de Anglería, contrastándolas con el enfoque biomédico moderno en el contexto dominicano.",
+          tags: ["taínos", "fenomenología", "filosofía", "República Dominicana"],
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2026/12/la-enfermedad-en-los-tainos-una.html"
+            }
+          ]
+        },
+        {
           id: "E1",
           title: "La idea de Dios, Dios.",
           context: "Reflexión filosófica y espiritual",
