@@ -40,7 +40,7 @@ window.PORTFOLIO_DATA = {
     featuredLines: [
       "Archivo completo y entradas originales en <a href=\"https://rzyo7.blogspot.com/\" target=\"_blank\" rel=\"noopener\"><strong>Mi blog (rzyo7.blogspot.com) ↗</strong></a>."
     ],
-    contactLine: "Para contacto, colaboraciones o consultas, visita la sección de <a href=\"#contacto\" data-page-nav=\"contacto\">Acerca y Contacto</a> o mi <a href=\"https://www.blogger.com/profile/17751734631479129377\" target=\"_blank\" rel=\"noopener\">perfil en Blogger ↗</a>."
+    contactLine: "Para contacto, colaboraciones o consultas, escríbeme a <a href=\"mailto:geovanihernandez@proton.me\">geovanihernandez@proton.me</a> o visita la sección <a href=\"#contacto\" data-page-nav=\"contacto\">Acerca y Contacto</a>."
   },
 
   sections: [
@@ -326,9 +326,9 @@ window.PORTFOLIO_DATA = {
       },
       {
         channel: "Correo electrónico",
-        detail: "Reemplaza este dato en static/js/data.js con tu correo real",
-        actionLabel: "tu-correo@ejemplo.com",
-        url: "mailto:tu-correo@ejemplo.com"
+        detail: "Consultas, colaboraciones o mensajes directos",
+        actionLabel: "geovanihernandez@proton.me",
+        url: "mailto:geovanihernandez@proton.me"
       }
       // Puedes añadir aquí GitHub, LinkedIn, ORCID o un formulario de Google:
       // {
