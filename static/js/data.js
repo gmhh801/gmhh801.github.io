@@ -1,0 +1,304 @@
+/**
+ * Datos del portafolio personal de Geovani Misael Hernández H.
+ * Edita este archivo para actualizar tu perfil, secciones, textos o enlaces.
+ */
+
+window.PORTFOLIO_DATA = {
+  profile: {
+    name: "Geovani Misael Hernández H.",
+    portrait: "static/img/avatar.svg", // Puedes cambiarlo por "static/img/foto.jpg"
+    siteNav: [
+      { id: "inicio", label: "Inicio", type: "page" },
+      { id: "contacto", label: "Acerca y Contacto", type: "page" },
+      { label: "Blog", url: "https://rzyo7.blogspot.com/", type: "external" }
+    ],
+    ledgerRows: [
+      {
+        label: "Formación",
+        value: "Bibliotecología y Estudios de la Información · UNAM",
+        primary: true
+      },
+      {
+        label: "Enfoque",
+        value: "Servicios bibliotecarios, organización de la información y referencia digital",
+        primary: true
+      },
+      {
+        label: "Intereses",
+        value: "Información y brecha digital &nbsp;·&nbsp; Filosofía &nbsp;·&nbsp; Ensayo y escritura creativa",
+        primary: false
+      },
+      {
+        label: "Licencia",
+        value: "<a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>",
+        primary: false
+      }
+    ],
+    bioParagraphs: [
+      "En este espacio reúno algunos de los trabajos realizados durante mi formación como bibliotecólogo en la <strong>Universidad Nacional Autónoma de México (UNAM)</strong>, junto con ensayos sobre el fenómeno de la información, divulgación y textos de escritura personal."
+    ],
+    featuredLines: [
+      "Archivo completo y entradas originales en <a href=\"https://rzyo7.blogspot.com/\" target=\"_blank\" rel=\"noopener\"><strong>Mi blog (rzyo7.blogspot.com) ↗</strong></a>."
+    ],
+    contactLine: "Para contacto, colaboraciones o consultas, visita la sección de <a href=\"#contacto\" data-page-nav=\"contacto\">Acerca y Contacto</a> o mi <a href=\"https://www.blogger.com/profile/17751734631479129377\" target=\"_blank\" rel=\"noopener\">perfil en Blogger ↗</a>."
+  },
+
+  sections: [
+    {
+      id: "bibliotecologia",
+      num: "01",
+      title: "Bibliotecología y Servicios de Información",
+      shortLabel: "Bibliotecología",
+      columns: ["Título y materiales", "Contexto / Materia", "Institución / Año"],
+      items: [
+        {
+          id: "B1",
+          title: "Elementos para el diseño de servicios bibliotecarios y de información: biblioteca especializada",
+          context: "Servicios bibliotecarios y de información",
+          venue: "<strong>UNAM</strong> · Jun 2022",
+          drawerLabel: "Resumen",
+          abstract: "Trabajo final dedicado al diseño de servicios en bibliotecas especializadas. Parte de una aproximación conceptual, tipología y descripción de los servicios bibliotecarios y de información, para después analizar las características particulares de la biblioteca especializada y proponer una síntesis aplicada a su diseño.",
+          tags: ["bibliotecas", "diseño", "servicios", "información"],
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2022/06/elementos-para-el-diseno-de-servicios.html"
+            }
+          ]
+        },
+        {
+          id: "B2",
+          title: "El concepto de información: una perspectiva desde el colegio",
+          context: "Métodos de investigación cualitativos",
+          venue: "<strong>UNAM</strong> · Jun 2022",
+          drawerLabel: "Resumen",
+          abstract: "Proyecto final que revisa distintas aproximaciones teóricas al concepto de información y plantea reflexiones propias desde la perspectiva disciplinar de la bibliotecología y el colegio.",
+          tags: ["bibliotecología", "definición", "información"],
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2022/06/el-concepto-de-informacion-una.html"
+            }
+          ]
+        },
+        {
+          id: "B3",
+          title: "Servicio de Referencia Digital: Propuesta para la Biblioteca de las Revoluciones de México",
+          context: "Consulta 2",
+          venue: "<strong>UNAM</strong> · May 2022",
+          drawerLabel: "Resumen",
+          abstract: "Propuesta de implementación de un servicio de referencia digital diseñada para la Biblioteca de las Revoluciones de México. Describe los fundamentos del servicio de referencia, analiza el perfil y necesidades de dicha biblioteca y evalúa distintas alternativas tecnológicas para proponer una herramienta pertinente.",
+          tags: ["referencia", "digital", "biblioteca", "México"],
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2022/05/servicio-de-referencia-digital.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "ensayos",
+      num: "02",
+      title: "Ensayos, Filosofía y Divulgación",
+      shortLabel: "Ensayos y Divulgación",
+      columns: ["Título y materiales", "Tema / Enfoque", "Fecha"],
+      items: [
+        {
+          id: "E1",
+          title: "La idea de Dios, Dios.",
+          context: "Reflexión filosófica y espiritual",
+          venue: "Jun 2025",
+          drawerLabel: "Fragmento",
+          abstract: "Lectura reflexiva a partir del diario de San Pablo de la Cruz (1720) y de la noción heideggeriana de «la voz del silencio del ser», en torno a la melancolía interior, la salida de la mundanidad y la experiencia que da origen a una vocación.",
+          tags: ["filosofía", "reflexión"],
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2025/06/la-idea-de-dios-dios.html"
+            }
+          ]
+        },
+        {
+          id: "E2",
+          title: "Las personas con menos educación se encuentran en mayor desventaja ante el daño que puede derivarse del uso del Internet",
+          context: "Reseña / Brecha digital",
+          venue: "Jun 2022",
+          drawerLabel: "Resumen",
+          abstract: "Síntesis y comentario del estudio publicado en The Information Society (Scheerder, van Deursen y van Dijk, 2019), que muestra cómo, más allá de los beneficios habituales del acceso a Internet, las personas con menor nivel educativo quedan en mayor desventaja frente a las consecuencias negativas derivadas de su uso.",
+          tags: ["internet", "educación", "desventaja", "estudio"],
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2022/06/las-personas-con-menos-educacion-se.html"
+            }
+          ]
+        },
+        {
+          id: "E3",
+          title: "Organización",
+          context: "Orden, caos y significado",
+          venue: "Feb 2021",
+          drawerLabel: "Fragmento",
+          abstract: "Ordenamos para obtener un significado; así las letras pueden tener varios tipos de ordenamiento: desde el más estricto, con sus reglas de sintaxis y gramática, hasta el total desorden. Todo orden nos dice algo: una forma o un caos. Nuestros argumentos ordenados forman libros, y los libros ordenados forman bibliotecas.",
+          tags: ["organización", "caos", "bibliotecas"],
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2021/02/organizacion.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "escritura",
+      num: "03",
+      title: "Escritura y Poesía",
+      shortLabel: "Escritura y Poesía",
+      columns: ["Título y materiales", "Forma", "Fecha"],
+      items: [
+        {
+          id: "L1",
+          title: "Consummatum est.",
+          context: "Poesía",
+          venue: "Nov 2026",
+          drawerLabel: "Fragmento",
+          isVerse: true,
+          abstract: "Jesús levanto la mirada,\ny observó al panteón,\nya in sihuatl, y al varón.\nY el aire no era suficiente,\nno ya para una palabra,\nni para una oración.",
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2026/11/consummatum-est.html"
+            }
+          ]
+        },
+        {
+          id: "L2",
+          title: "Lotería",
+          context: "Poesía",
+          venue: "Nov 2026",
+          drawerLabel: "Fragmento",
+          isVerse: true,
+          abstract: "Ojos dulces,\n¿qué tejerás?\nBoca de hielo,\nruido blanco.\nEl calor del terror,\nel amarillo de tu incienso.",
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2026/11/loteria.html"
+            }
+          ]
+        },
+        {
+          id: "L3",
+          title: "La carta de Casandra",
+          context: "Poesía",
+          venue: "Oct 2026",
+          drawerLabel: "Fragmento",
+          isVerse: true,
+          abstract: "Si Casandra hubiera escrito\nno habría tanta calumnia.\nSi eligiera el símbolo,\n¿igual su don sería un peligro?",
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2026/10/la-carta-de-casandra.html"
+            }
+          ]
+        },
+        {
+          id: "L4",
+          title: "Ya ahora un orgasmo, ya ahora en un asesinato",
+          context: "Prosa / Diálogo",
+          venue: "Dic 2025",
+          drawerLabel: "Fragmento",
+          isVerse: true,
+          abstract: "Si escribo sobre tu muerte\nletra, sílaba y juicio\nTe doy la pistola, te presto mis sentidos\ny lo que se conoce como identidad.",
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2025/12/ya-ahora-un-orgasmo-ya-ahora-en-un.html"
+            }
+          ]
+        },
+        {
+          id: "L5",
+          title: "esqueleto de perra muerta.",
+          context: "Poesía",
+          venue: "Nov 2025",
+          drawerLabel: "Fragmento",
+          isVerse: true,
+          abstract: "Bailas cn migo,\nen mis neuronas, en mis células,\npero abandonas ante el dolor,\nante la muerte,\ntu también buscas sobrevivir,\noh sapientia.",
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2025/11/esqueleto-de-perra-muerta.html"
+            }
+          ]
+        },
+        {
+          id: "L6",
+          title: "Robert Low",
+          context: "Narrativa / Apuntes",
+          venue: "Nov 2025",
+          drawerLabel: "Fragmento",
+          abstract: "Apuntes narrativos y fragmentos sobre tecnología, tiempo invertido, realidad sintética y el título «Polis Eutanasia».",
+          links: [
+            {
+              label: "Leer completo",
+              url: "https://rzyo7.blogspot.com/2025/11/robert-low.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+
+  contactPage: {
+    title: "Acerca y Contacto",
+    subtitle: "Perfil, canales de contacto y licencia",
+    contactRows: [
+      {
+        channel: "Blog personal",
+        detail: "Archivo principal de textos académicos y literarios",
+        actionLabel: "rzyo7.blogspot.com",
+        url: "https://rzyo7.blogspot.com/"
+      },
+      {
+        channel: "Perfil de autor",
+        detail: "Perfil público en Blogger (activo desde febrero de 2021)",
+        actionLabel: "Ver perfil",
+        url: "https://www.blogger.com/profile/17751734631479129377"
+      },
+      {
+        channel: "Correo electrónico",
+        detail: "Reemplaza este dato en static/js/data.js con tu correo real",
+        actionLabel: "tu-correo@ejemplo.com",
+        url: "mailto:tu-correo@ejemplo.com"
+      }
+      // Puedes añadir aquí GitHub, LinkedIn, ORCID o un formulario de Google:
+      // {
+      //   channel: "GitHub",
+      //   detail: "Código y proyectos abiertos",
+      //   actionLabel: "github.com/tu-usuario",
+      //   url: "https://github.com/tu-usuario"
+      // }
+    ],
+    topicsRows: [
+      {
+        area: "Bibliotecología",
+        detail: "Diseño de servicios bibliotecarios, bibliotecas especializadas y servicios de referencia digital",
+        place: "UNAM"
+      },
+      {
+        area: "Estudios de la información",
+        detail: "Concepto de información, organización del conocimiento y brecha digital",
+        place: "Investigación y divulgación"
+      },
+      {
+        area: "Escritura y filosofía",
+        detail: "Ensayos breves, poesía y apuntes narrativos",
+        place: "2021 – 2026"
+      }
+    ],
+    licenseNoteHtml: "Todo el contenido publicado en <em>Mi blog académico</em> por Geovani Hernández se distribuye bajo una <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional</a>, salvo que se indique lo contrario."
+  }
+};
