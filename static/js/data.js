@@ -6,7 +6,7 @@
 window.PORTFOLIO_DATA = {
   profile: {
     name: "Geovani Misael Hernández H.",
-    portrait: "static/img/avatar.svg", // Puedes cambiarlo por "static/img/foto.jpg"
+    portrait: "static/img/profile.jpg",
     siteNav: [
       { id: "inicio", label: "Inicio", type: "page" },
       { id: "contacto", label: "Acerca y Contacto", type: "page" },
