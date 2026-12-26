@@ -59,6 +59,22 @@ window.PORTFOLIO_DATA = {
       columns: ["Proyecto y enlaces", "Tipo", "Plataforma"],
       items: [
         {
+          id: "P0",
+          title: "Ollin Desktop",
+          badges: ["GPL-3.0"],
+          context: "Software de escritorio · Rust nativo",
+          venue: "<strong>GitHub</strong> · v0.2.0",
+          drawerLabel: "Descripción",
+          abstract: "Inspirado en el Nahui Ollin («Cuatro Movimiento»), Ollin Desktop es una aplicación ultra-liviana en Rust nativo (winit + softbuffer + cosmic-text) de barras flotantes para el escritorio. Además de RSS y archivos de texto locales, incluye 8 presets cíclicos (en su mayoría 100 % offline): Tonalpohualli y Xiuhpohualli, astronomía en tiempo real, Liturgia de las Horas sincronizada en español/latín/griego, Evangelio del día, Santoral, calendario Hebreo, calendario Islámico (Hijri/Salat) y efemérides de la ONU.",
+          tags: ["Rust", "software libre", "calendarios", "liturgia", "astronomía"],
+          links: [
+            {
+              label: "Repositorio en GitHub",
+              url: "https://github.com/gmhh801/ollin-desktop"
+            }
+          ]
+        },
+        {
           id: "P1",
           title: "Diario Espiritual — San Pablo de la Cruz",
           context: "Edición digital y archivo navegable",
@@ -422,6 +438,12 @@ window.PORTFOLIO_DATA = {
         detail: "Directorio de profesos temporales — Congregación de la Pasión",
         actionLabel: "pasionistasreg.com",
         url: "https://www.pasionistasreg.com/profesos-temporales"
+      },
+      {
+        channel: "GitHub",
+        detail: "Repositorios y software libre (Ollin Desktop, portafolio)",
+        actionLabel: "github.com/gmhh801",
+        url: "https://github.com/gmhh801"
       },
       {
         channel: "Correo electrónico",
