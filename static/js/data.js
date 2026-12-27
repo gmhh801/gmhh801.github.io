@@ -358,7 +358,7 @@ window.PORTFOLIO_DATA = {
       items: [
         {
           id: "L1",
-          title: "Consummatum est.",
+          title: "Confortado",
           context: "Poesía",
           venue: "Nov 2026",
           drawerLabel: "Fragmento",
@@ -403,7 +403,7 @@ window.PORTFOLIO_DATA = {
         },
         {
           id: "L4",
-          title: "Ya ahora un orgasmo, ya ahora en un asesinato",
+          title: "Mis vocales se desproman",
           context: "Prosa / Diálogo",
           venue: "Dic 2025",
           drawerLabel: "Fragmento",
@@ -418,7 +418,7 @@ window.PORTFOLIO_DATA = {
         },
         {
           id: "L5",
-          title: "esqueleto de perra muerta.",
+          title: "Tu también buscas sobrevivir",
           context: "Poesía",
           venue: "Nov 2025",
           drawerLabel: "Fragmento",
