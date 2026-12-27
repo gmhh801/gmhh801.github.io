@@ -75,6 +75,10 @@ window.PORTFOLIO_DATA = {
             {
               label: "Repositorio en GitHub",
               url: "https://github.com/gmhh801/devocionario-pasionista"
+            },
+            {
+              label: "DOI (Zenodo)",
+              url: "https://doi.org/10.5281/zenodo.25699651"
             }
           ]
         },
