@@ -15,12 +15,12 @@ window.PORTFOLIO_DATA = {
     ledgerRows: [
       {
         label: "Pasionistas",
-        value: "<a href=\"https://www.pasionistasreg.com/profesos-temporales\" target=\"_blank\" rel=\"noopener\">Congregación de la Pasión · Provincia de Cristo Rey</a> <span class=\"status-tag\">(hermano en formación)</span>",
+        value: "<a href=\"https://www.pasionistasreg.com/profesos-temporales\" target=\"_blank\" rel=\"noopener\">Congregación de la Pasión · Provincia de Cristo Rey</a> <span class=\"status-tag\">(profeso temporal)</span>",
         primary: true
       },
       {
         label: "Instituto Bonó",
-        value: "Filosofía · República Dominicana <span class=\"status-tag\">(en curso)</span>",
+        value: "Filosofía · República Dominicana <span class=\"status-tag\">(2024–)</span>",
         primary: true
       },
       {
