@@ -440,6 +440,12 @@ window.PORTFOLIO_DATA = {
         url: "https://www.pasionistasreg.com/profesos-temporales"
       },
       {
+        channel: "ORCID",
+        detail: "Identificador persistente de autor y registro académico",
+        actionLabel: "0009-0005-8161-5166",
+        url: "https://orcid.org/0009-0005-8161-5166"
+      },
+      {
         channel: "GitHub",
         detail: "Repositorios y software libre (Ollin Desktop, portafolio)",
         actionLabel: "github.com/gmhh801",
