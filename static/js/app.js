@@ -1,5 +1,5 @@
 /**
- * Geovani Misael Hernández H. — Portafolio Personal
+ * Geovani Misael Hernández — Portafolio Personal
  * Controlador de vista tipo índice tabular suizo (sin frameworks)
  */
 
@@ -306,7 +306,9 @@
     });
   }
 
-  if (document.readyState === "loading") {
+  if (document.getElementById("site-intro") && document.getElementById("sections-container")) {
+    init();
+  } else if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else {
     init();
