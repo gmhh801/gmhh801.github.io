@@ -63,7 +63,7 @@ window.PORTFOLIO_DATA = {
           title: "Devocionario Pasionista · Memoria de la Pasión",
           badges: ["PWA · Offline", "GPL-3.0"],
           context: "Aplicación web progresiva · Edición digital (asistida por IA)",
-          venue: "<strong>GitHub Pages</strong> · v0.1.0",
+          venue: "<strong>GitHub Pages</strong> · v0.2.0",
           drawerLabel: "Descripción",
           abstract: "Aplicación web progresiva (PWA) de bolsillo, 100 % offline y sin dependencias externas, creada con desarrollo asistido por IA para la oración personal y comunitaria en la espiritualidad pasionista. Reúne el Reloj de la Pasión (24 h), Corona de las Cinco Llagas, Corona de los Siete Dolores, Viacrucis con 14 mosaicos, Grados de la Pasión, Siete Palabras, Letanías, el soneto «No me mueve, mi Dios…» y 28 sentencias contextualizadas de San Pablo de la Cruz. Código libre GPL-3.0; textos acreditados a sus fuentes pasionistas.",
           tags: ["PWA", "offline", "espiritualidad pasionista", "edición digital", "desarrollo asistido por IA"],
