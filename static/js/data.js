@@ -195,6 +195,10 @@ window.PORTFOLIO_DATA = {
             {
               label: "Leer completo",
               url: "https://rzyo7.blogspot.com/2026/12/la-enfermedad-en-los-tainos-una.html"
+            },
+            {
+              label: "PDF · DOI (Zenodo)",
+              url: "https://doi.org/10.5281/zenodo.25675522"
             }
           ]
         },
