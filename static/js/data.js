@@ -30,7 +30,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         label: "Intereses",
-        value: "Filosofía y fenomenología &nbsp;·&nbsp; Espiritualidad pasionista &nbsp;·&nbsp; Organización de la información &nbsp;·&nbsp; Edición digital",
+        value: "Filosofía y fenomenología &nbsp;·&nbsp; Espiritualidad pasionista &nbsp;·&nbsp; Organización de la información &nbsp;·&nbsp; Desarrollo de software asistido por IA",
         primary: false
       },
       {
@@ -62,11 +62,11 @@ window.PORTFOLIO_DATA = {
           id: "P0",
           title: "Ollin Desktop",
           badges: ["GPL-3.0"],
-          context: "Software de escritorio · Rust nativo",
+          context: "Software de escritorio · Rust (asistido por IA)",
           venue: "<strong>GitHub</strong> · v0.2.0",
           drawerLabel: "Descripción",
-          abstract: "Inspirado en el Nahui Ollin («Cuatro Movimiento»), Ollin Desktop es una aplicación ultra-liviana en Rust nativo (winit + softbuffer + cosmic-text) de barras flotantes para el escritorio. Además de RSS y archivos de texto locales, incluye 8 presets cíclicos (en su mayoría 100 % offline): Tonalpohualli y Xiuhpohualli, astronomía en tiempo real, Liturgia de las Horas sincronizada en español/latín/griego, Evangelio del día, Santoral, calendario Hebreo, calendario Islámico (Hijri/Salat) y efemérides de la ONU.",
-          tags: ["Rust", "software libre", "calendarios", "liturgia", "astronomía"],
+          abstract: "Inspirado en el Nahui Ollin («Cuatro Movimiento»), Ollin Desktop es una aplicación ultra-liviana en Rust nativo (winit + softbuffer + cosmic-text) de barras flotantes para el escritorio, concebida y desarrollada con asistencia de inteligencia artificial. Además de RSS y archivos de texto locales, incluye 8 presets cíclicos (en su mayoría 100 % offline): Tonalpohualli y Xiuhpohualli, astronomía en tiempo real, Liturgia de las Horas sincronizada en español/latín/griego, Evangelio del día, Santoral, calendario Hebreo, calendario Islámico (Hijri/Salat) y efemérides de la ONU.",
+          tags: ["Rust", "desarrollo asistido por IA", "software libre", "calendarios", "liturgia"],
           links: [
             {
               label: "Repositorio en GitHub",
@@ -451,13 +451,6 @@ window.PORTFOLIO_DATA = {
         actionLabel: "geovanihernandez@proton.me",
         url: "mailto:geovanihernandez@proton.me"
       }
-      // Puedes añadir aquí GitHub, LinkedIn, ORCID o un formulario de Google:
-      // {
-      //   channel: "GitHub",
-      //   detail: "Código y proyectos abiertos",
-      //   actionLabel: "github.com/tu-usuario",
-      //   url: "https://github.com/tu-usuario"
-      // }
     ],
     topicsRows: [
       {
@@ -474,6 +467,11 @@ window.PORTFOLIO_DATA = {
         area: "Bibliotecología",
         detail: "Catalogación (RCAA2 / MARC 21), diseño de servicios bibliotecarios y referencia digital",
         place: "FFyL · UNAM"
+      },
+      {
+        area: "Desarrollo de software asistido por IA",
+        detail: "Diseño y prototipado de herramientas de escritorio, edición web estática y flujos abiertos con apoyo de IA",
+        place: "Rust · Web estática"
       },
       {
         area: "Estudios de la información y escritura",
