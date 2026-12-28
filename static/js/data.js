@@ -62,11 +62,11 @@ window.PORTFOLIO_DATA = {
           id: "P4",
           title: "Devocionario Pasionista · Memoria de la Pasión",
           badges: ["PWA · Offline", "GPL-3.0"],
-          context: "Aplicación web progresiva · Edición digital (asistida por IA)",
-          venue: "<strong>GitHub Pages</strong> · v0.2.0",
+          context: "Aplicación web progresiva · Edición digital y audio (asistida por IA)",
+          venue: "<strong>GitHub Pages</strong> · v0.3.0",
           drawerLabel: "Descripción",
-          abstract: "Aplicación web progresiva (PWA) de bolsillo, 100 % offline y sin dependencias externas, creada con desarrollo asistido por IA para la oración personal y comunitaria en la espiritualidad pasionista. Reúne el Reloj de la Pasión (24 h), Corona de las Cinco Llagas, Corona de los Siete Dolores, Viacrucis con 14 mosaicos, Grados de la Pasión, Siete Palabras, Letanías, el soneto «No me mueve, mi Dios…» y 28 sentencias contextualizadas de San Pablo de la Cruz. Código libre GPL-3.0; textos acreditados a sus fuentes pasionistas.",
-          tags: ["PWA", "offline", "espiritualidad pasionista", "edición digital", "desarrollo asistido por IA"],
+          abstract: "Aplicación web progresiva (PWA) de bolsillo, 100 % offline y sin dependencias externas, creada con desarrollo asistido por IA para la oración personal y comunitaria en la espiritualidad pasionista. Incluye audio neuronal grabado y fondos sonoros locales para las 9 devociones tradicionales (Reloj de la Pasión 24 h con mosaicos, Cinco Llagas, Siete Dolores, Viacrucis a dos voces, Grados, Siete Palabras, Letanías y Soneto), 28 sentencias de San Pablo de la Cruz, el Diario Espiritual completo (1720–1721) con escucha sincronizada, 15 Santos y Beatos Pasionistas, cuaderno privado de intenciones y pestaña Comunidad. Código libre GPL-3.0; textos e imágenes acreditados a sus fuentes.",
+          tags: ["PWA", "offline", "audio neuronal", "espiritualidad pasionista", "edición digital", "desarrollo asistido por IA"],
           links: [
             {
               label: "Abrir devocionario",
