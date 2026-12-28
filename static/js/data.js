@@ -63,7 +63,7 @@ window.PORTFOLIO_DATA = {
           title: "Devocionario Pasionista · Memoria de la Pasión",
           badges: ["PWA · Offline", "Android APK", "GPL-3.0"],
           context: "PWA y app Android nativa · Edición digital y audio (asistida por IA)",
-          venue: "<strong>GitHub Pages · Android</strong> · v0.3.2",
+          venue: "<strong>GitHub Pages · Android</strong> · v0.3.3",
           drawerLabel: "Descripción",
           abstract: "Aplicación web progresiva (PWA) y app nativa para Android (APK firmada con Capacitor 7, 15.7 MB) 100 % offline y sin dependencias externas, creada con desarrollo asistido por IA para la oración personal y comunitaria en la espiritualidad pasionista. Incluye audio neuronal Opus offline con controles en pantalla de bloqueo y fondos sonoros locales para las 9 devociones tradicionales (Reloj de la Pasión 24 h con mosaicos y notificaciones nativas, Cinco Llagas, Siete Dolores, Viacrucis a dos voces, Grados, Siete Palabras, Letanías y Soneto), 28 sentencias de San Pablo de la Cruz, el Diario Espiritual completo (1720–1721) con escucha sincronizada, 15 Santos y Beatos Pasionistas, cuaderno privado de intenciones y pestaña Comunidad. Código libre GPL-3.0; textos e imágenes acreditados a sus fuentes.",
           tags: ["PWA", "Android APK", "offline", "audio neuronal", "espiritualidad pasionista", "desarrollo asistido por IA"],
@@ -74,7 +74,7 @@ window.PORTFOLIO_DATA = {
             },
             {
               label: "Descargar APK (Android)",
-              url: "https://github.com/gmhh801/devocionario-pasionista/releases/download/v0.3.2/Devocionario-Pasionista-v0.3.2.apk"
+              url: "https://github.com/gmhh801/devocionario-pasionista/releases/download/v0.3.3/Devocionario-Pasionista-v0.3.3.apk"
             },
             {
               label: "Repositorio en GitHub",
