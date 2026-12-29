@@ -30,7 +30,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         label: "Intereses",
-        value: "Filosofía y fenomenología &nbsp;·&nbsp; Espiritualidad pasionista &nbsp;·&nbsp; Organización de la información &nbsp;·&nbsp; Desarrollo de software asistido por IA",
+        value: "Filosofía, fenomenología y hermenéutica &nbsp;·&nbsp; Espiritualidad pasionista &nbsp;·&nbsp; Organización de la información &nbsp;·&nbsp; Humanidades digitales e IA abierta",
         primary: false
       },
       {
@@ -503,7 +503,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         channel: "GitHub",
-        detail: "Repositorios y software libre (Ollin Desktop, portafolio)",
+        detail: "Repositorios, skills y software libre (Tēzcatl Hermenéutico, Devocionario Pasionista, Ollin Desktop)",
         actionLabel: "github.com/gmhh801",
         url: "https://github.com/gmhh801"
       },
@@ -531,9 +531,9 @@ window.PORTFOLIO_DATA = {
         place: "FFyL · UNAM"
       },
       {
-        area: "Desarrollo de software asistido por IA",
-        detail: "Diseño y prototipado de herramientas de escritorio, edición web estática y flujos abiertos con apoyo de IA",
-        place: "Rust · Web estática"
+        area: "Humanidades digitales e IA abierta",
+        detail: "Diseño de metodologías abiertas (Agent Skills), edición digital y software libre asistido por IA",
+        place: "Rust · Web / Android · Markdown / Git"
       },
       {
         area: "Estudios de la información y escritura",
