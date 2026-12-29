@@ -256,7 +256,7 @@ window.PORTFOLIO_DATA = {
         },
         {
           id: "E1",
-          title: "La idea de Dios, Dios.",
+          title: "Hasta aquí la razón",
           context: "Reflexión filosófica y espiritual",
           venue: "Jun 2025",
           drawerLabel: "Fragmento",
