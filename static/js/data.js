@@ -59,6 +59,34 @@ window.PORTFOLIO_DATA = {
       columns: ["Proyecto y enlaces", "Tipo", "Plataforma"],
       items: [
         {
+          id: "P6",
+          title: "Cinco Llagas · Contemplación 3D",
+          badges: ["3D · Three.js", "PWA · Android APK", "GPL-3.0"],
+          context: "PWA 3D y app Android nativa · Contemplación pasionista (asistida por IA)",
+          venue: "<strong>GitHub Pages · Android</strong> · v1.0.0",
+          drawerLabel: "Descripción",
+          abstract: "Aplicación hermana del Devocionario Pasionista (PWA 100 % offline y APK Android firmada con Capacitor 7 y R8, 4.5 MB) dedicada a profundizar en la Corona de las Cinco Llagas de la Congregación de la Pasión. Integra un escaneo fotogramétrico histórico del Crucifijo italiano barroco en palisandro y madera de boj (The Hunt Museum, CC BY 4.0, optimizado con WebP 2K y Draco offline) con pegado exacto de las cinco heridas por raycast, cámara cinematográfica sincronizada con audio neuronal Opus, cuentas interactivas con respuesta háptica nativa, silencio contemplativo configurable, atmósferas Web Audio locales, giroscopio contemplativo opcional, signo litúrgico de sangre en viernes y Hora Nona (y sangre y agua en el Costado), profundización bíblica y sentencias de San Pablo de la Cruz, Modo Libre y Modo Oratorio.",
+          tags: ["Three.js", "WebGL", "patrimonio 3D", "PWA", "Android APK", "espiritualidad pasionista", "desarrollo asistido por IA"],
+          links: [
+            {
+              label: "Abrir aplicación 3D",
+              url: "https://gmhh801.github.io/cinco-llagas/"
+            },
+            {
+              label: "Descargar APK (Android)",
+              url: "https://github.com/gmhh801/cinco-llagas/releases/download/v1.0.0/Cinco-Llagas-3D-v1.0.0.apk"
+            },
+            {
+              label: "Repositorio en GitHub",
+              url: "https://github.com/gmhh801/cinco-llagas"
+            },
+            {
+              label: "DOI (Zenodo)",
+              url: "https://doi.org/10.5281/zenodo.25745487"
+            }
+          ]
+        },
+        {
           id: "P5",
           title: "Tēzcatl Hermenéutico",
           badges: ["Agent Skill", "CC BY-SA 4.0 · MIT"],
@@ -503,7 +531,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         channel: "GitHub",
-        detail: "Repositorios, skills y software libre (Tēzcatl Hermenéutico, Devocionario Pasionista, Ollin Desktop)",
+        detail: "Repositorios, skills y software libre (Cinco Llagas 3D, Tēzcatl Hermenéutico, Devocionario Pasionista, Ollin Desktop)",
         actionLabel: "github.com/gmhh801",
         url: "https://github.com/gmhh801"
       },
