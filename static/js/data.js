@@ -59,6 +59,26 @@ window.PORTFOLIO_DATA = {
       columns: ["Proyecto y enlaces", "Tipo", "Plataforma"],
       items: [
         {
+          id: "P5",
+          title: "Tēzcatl Hermenéutico",
+          badges: ["Agent Skill", "CC BY-SA 4.0 · MIT"],
+          context: "Skill (SKILL.md) y metodología abierta de trabajo intelectual con IA",
+          venue: "<strong>GitHub · Zenodo</strong> · v0.1.1",
+          drawerLabel: "Descripción",
+          abstract: "Skill compatible con agentes de IA (SKILL.md) y metodología abierta de trabajo intelectual inspirada en el tlamatini náhuatl (tēzcatl necoc xapo, «espejo horadado, pulido por ambos lados»), los valores de Programming Historian y el Instructivo de uso de IA del Instituto Superior Pedro Francisco Bonó. Articula semilla orgánica en audio con huellas SHA-256, auditoría directa de fuentes primarias contra alucinaciones bibliográficas, un espejo dialógico de dos caras (choque crítico socrático y reconstrucción hermenéutica de meta-preguntas), scripts en Bash y Python/PangoCairo para hojas imprimibles y trazabilidad transparente en Markdown y Git.",
+          tags: ["Agent Skill", "humanidades digitales", "hermenéutica", "filosofía náhuatl", "metodología abierta", "integridad académica"],
+          links: [
+            {
+              label: "Repositorio en GitHub",
+              url: "https://github.com/gmhh801/tezcatl-hermeneutico"
+            },
+            {
+              label: "DOI (Zenodo)",
+              url: "https://doi.org/10.5281/zenodo.25742779"
+            }
+          ]
+        },
+        {
           id: "P4",
           title: "Devocionario Pasionista · Memoria de la Pasión",
           badges: ["PWA · Offline", "Android APK", "GPL-3.0"],
