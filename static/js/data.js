@@ -63,9 +63,9 @@ window.PORTFOLIO_DATA = {
           title: "Cinco Llagas · Contemplación 3D",
           badges: ["3D · Three.js", "PWA · Android APK", "GPL-3.0"],
           context: "PWA 3D y app Android nativa · Contemplación pasionista (asistida por IA)",
-          venue: "<strong>GitHub Pages · Android</strong> · v1.1.0",
+          venue: "<strong>GitHub Pages · Android</strong> · v1.2.0",
           drawerLabel: "Descripción",
-          abstract: "Aplicación hermana del Devocionario Pasionista (PWA 100 % offline y APK Android firmada con Capacitor 7, R8 y widget nativo 4×2, 4.5 MB) dedicada a profundizar en la Corona de las Cinco Llagas de la Congregación de la Pasión. Integra un escaneo fotogramétrico histórico del Crucifijo italiano barroco en palisandro y madera de boj (The Hunt Museum, CC BY 4.0, optimizado con WebP 2K y Draco offline) calibrado al milímetro con interfaz modular en 3 niveles (Esencial sin texto por defecto con anillo de 5 Glorias, Oración y Profundo), cámara cinematográfica sincronizada con audio neuronal Opus, respuesta háptica nativa, silencio contemplativo configurable, atmósferas Web Audio locales, giroscopio contemplativo, signo litúrgico de sangre en viernes y Hora Nona (y sangre y agua en el Costado), profundización bíblica y sentencias de San Pablo de la Cruz, calibrador X/Y y sección de créditos.",
+          abstract: "Aplicación hermana del Devocionario Pasionista (PWA 100 % offline y APK Android firmada con Capacitor 7, R8, reproducción en segundo plano y 3 widgets nativos, 5.1 MB) dedicada a profundizar en la Corona de las Cinco Llagas de la Congregación de la Pasión. Integra un escaneo fotogramétrico histórico del Crucifijo italiano barroco en palisandro y madera de boj (The Hunt Museum, CC BY 4.0, optimizado con WebP 2K y Draco offline) calibrado al milímetro con interfaz modular en 3 niveles (Esencial sin texto por defecto con anillo de 5 Glorias, exploración libre 360° y reinicio protegido, Oración y Profundo), cámara cinematográfica sincronizada con audio neuronal Opus y aviso inteligente de volumen multimedia, servicio nativo de reproducción con pantalla apagada, 3 widgets de escritorio (Contemplación 4×2, Cinco Símbolos en vivo y detalle pictórico del Cristo crucificado de Diego Velázquez), respuesta háptica nativa, silencio contemplativo configurable, atmósferas Web Audio locales, giroscopio contemplativo, signo litúrgico de sangre en viernes y Hora Nona (y sangre y agua en el Costado), reinicio inteligente cada 24 h, profundización bíblica y sentencias de San Pablo de la Cruz, calibrador X/Y y sección de créditos.",
           tags: ["Three.js", "WebGL", "patrimonio 3D", "PWA", "Android APK", "widgets", "espiritualidad pasionista", "desarrollo asistido por IA"],
           links: [
             {
@@ -74,7 +74,7 @@ window.PORTFOLIO_DATA = {
             },
             {
               label: "Descargar APK (Android)",
-              url: "https://github.com/gmhh801/cinco-llagas/releases/download/v1.1.0/Cinco-Llagas-3D-v1.1.0.apk"
+              url: "https://github.com/gmhh801/cinco-llagas/releases/download/v1.2.0/Cinco-Llagas-3D-v1.2.0.apk"
             },
             {
               label: "Repositorio en GitHub",
