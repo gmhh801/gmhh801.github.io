@@ -59,6 +59,34 @@ window.PORTFOLIO_DATA = {
       columns: ["Proyecto y enlaces", "Tipo", "Plataforma"],
       items: [
         {
+          id: "P7",
+          title: "Sin medida · Meditación numérica 3D",
+          badges: ["3D · Three.js", "PWA · Android APK", "GPL-3.0"],
+          context: "PWA 3D y app Android nativa · Meditación contemplativa (asistida por IA)",
+          venue: "<strong>GitHub Pages · Android</strong> · v1.0.0",
+          drawerLabel: "Descripción",
+          abstract: "Aplicación hermana de la Colección Pasionista (PWA 100 % offline y APK Android firmada con Capacitor 7, R8, continuidad en segundo plano y widget transparente adaptable 1×1/2×2/2×3, 2.2 MB) dedicada a la meditación numérica contemplativa en diálogo entre la imagen de la gota en el océano (San Pablo de la Cruz) y la medición simbólica del santuario (Apocalipsis). Articula un díptico 3D deslizable 1:1 en Three.js con compositor WebGL HDR unificado (0 % GPU en la escena oculta): una hoja botánica con física GLSL de gotas cayendo al océano nocturno y los pies anatómicos del Crucificado en alabastro (MakeHuman CC0) sobre un cáliz dorado y altar románico. Incluye motor de audio híbrido Opus (57 KB offline) con convolución dual Océano/Capilla, crossfade estéreo 1:1 y armonía generativa en Re Dórico, motor de cadencias orgánicas (Orgánico, Latido HRV, Aquietamiento, Constante y Al toque), conteo Océano (∞) o número libre, interfaz modular en 3 niveles y temas Vigilia, Breviario y Marfil.",
+          tags: ["Three.js", "WebGL", "GLSL", "audio generativo", "PWA", "Android APK", "widget", "espiritualidad pasionista", "desarrollo asistido por IA"],
+          links: [
+            {
+              label: "Abrir aplicación 3D",
+              url: "https://gmhh801.github.io/sin-medida/"
+            },
+            {
+              label: "Descargar APK (Android)",
+              url: "https://github.com/gmhh801/sin-medida/releases/download/v1.0.0/Sin-Medida-3D-v1.0.0.apk"
+            },
+            {
+              label: "Repositorio en GitHub",
+              url: "https://github.com/gmhh801/sin-medida"
+            },
+            {
+              label: "DOI (Zenodo)",
+              url: "https://doi.org/10.5281/zenodo.25885853"
+            }
+          ]
+        },
+        {
           id: "P6",
           title: "Cinco Llagas · Contemplación 3D",
           badges: ["3D · Three.js", "PWA · Android APK", "GPL-3.0"],
@@ -531,7 +559,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         channel: "GitHub",
-        detail: "Repositorios, skills y software libre (Cinco Llagas 3D, Tēzcatl Hermenéutico, Devocionario Pasionista, Ollin Desktop)",
+        detail: "Repositorios, skills y software libre (Sin medida 3D, Cinco Llagas 3D, Tēzcatl Hermenéutico, Devocionario Pasionista, Ollin Desktop)",
         actionLabel: "github.com/gmhh801",
         url: "https://github.com/gmhh801"
       },
@@ -566,7 +594,7 @@ window.PORTFOLIO_DATA = {
       {
         area: "Estudios de la información y escritura",
         detail: "Organización del conocimiento, brecha digital, ediciones digitales, ensayo y poesía",
-        place: "2021 – 2026"
+        place: "2021 – 2027"
       }
     ],
     licenseNoteHtml: "Los trabajos académicos, ensayos y materiales informativos publicados en <em>Cuaderno de Geovani Misael Hernández</em> se distribuyen bajo una <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</a>. <strong>Excepción:</strong> los textos de poesía y escritura literaria quedan reservados bajo © Geovani Misael Hernández — Todos los derechos reservados."
